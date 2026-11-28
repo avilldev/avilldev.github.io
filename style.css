@@ -305,7 +305,9 @@ a:visited {
   .theme-wrapper,
   .app-popup,
   #about-me-window,
-  #experience-window {
+  #experience-window,
+  #projects-window,
+  #vs-code-window {
     left: 5%;
     top: 10%;
     max-height: 80vh;

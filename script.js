@@ -180,7 +180,7 @@ menuExperience.addEventListener('click', () => {
     startMenu.style.display = 'none';
     
     document.querySelectorAll('.theme-wrapper').forEach(w => w.style.zIndex = 100);
-    menuExperience.style.zIndex = 2000;
+    experienceWindow.style.zIndex = 2000;
 });
 
 closeExperienceBtn.addEventListener('click', () => {
@@ -196,7 +196,7 @@ menuProjects.addEventListener('click', () => {
     startMenu.style.display = 'none';
     
     document.querySelectorAll('.theme-wrapper').forEach(w => w.style.zIndex = 100);
-    menuProjects.style.zIndex = 2000;
+    projectsWindow.style.zIndex = 2000;
 });
 
 closeProjectsBtn.addEventListener('click', () => {
