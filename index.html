@@ -8,7 +8,7 @@
   </head>
   <body>
     <div class="desktop-icons">
-      <div class="icon app-link" id="icon-vscode">
+      <div class="icon" id="icon-vscode">
         <img src="assets/imgs/vs-code-logo.png" alt="VS Code" />
         <span>VS Code</span>
       </div>
@@ -171,6 +171,34 @@
           <p class="sm-p">Description</p>
         </main>
       </nav>
+    </div>
+
+    <div class="theme-wrapper" id="vscode-window">
+      <header class="title-bar">
+        <span class="title-text"> vscode.exe </span>
+        <div class="title-buttons">
+          <button id="close-vscode-btn">X</button>
+        </div>
+      </header>
+      <div class="vscode-layout">
+        <aside class="vscode-sidebar">
+          <p>EXPLORER</p>
+          <ul>
+            <li>PORTFOLIO</li>
+            <li>index.html</li>
+            <li>style.css</li>
+            <li>script.js</li>
+          </ul>
+        </aside>
+        <main class="vscode-editor">
+          <div class="vscode-tabs">
+            <span class="active-tab"> index.html </span>
+          </div>
+          <div class="vscode-code">
+            <p>print("Hello, World!")</p>
+          </div>
+        </main>
+      </div>
     </div>
 
     <div id="bsod">
