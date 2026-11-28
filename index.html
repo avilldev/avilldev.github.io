@@ -1,194 +1,210 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Personal Website</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <div class="desktop-icons">
-        <div class="icon app-link" id="icon-vscode">
-            <img src="assets/imgs/vs-code-logo.png" alt="VS Code">
-            <span>VS Code</span>
-        </div>
-        <div class="icon app-link" id="icon-cards">
-            <img src="assets/imgs/card-front.png" alt="VS Code">
-            <span>Cards</span>
-        </div>
+      <div class="icon app-link" id="icon-vscode">
+        <img src="assets/imgs/vs-code-logo.png" alt="VS Code" />
+        <span>VS Code</span>
+      </div>
+      <div class="icon app-link" id="icon-cards">
+        <img src="assets/imgs/card-front.png" alt="VS Code" />
+        <span>Cards</span>
+      </div>
     </div>
 
     <div class="theme-wrapper">
-        <header class="title-bar">
-            <span class="title-text">
-                main.exe
-            </span>
-            <div class="title-buttons">
-                <button>?</button>
-                <button id="close-btn">X</button>
-            </div>
-        </header>
+      <header class="title-bar">
+        <span class="title-text"> main.exe </span>
+        <div class="title-buttons">
+          <button>?</button>
+          <button id="close-btn">X</button>
+        </div>
+      </header>
 
-        <nav>
-            <main>
-                <h1>Hi! I am Andrés.</h1>
-                <p>
-                    Welcome to my personal website! Currently in progress, being built from scratch using HTML, CSS, and JS.
-                </p>
-                <a href="https://github.com/avilldev" target="_blank" rel="noopener noreferrer">
-                    Check out my GitHub!
-                </a>
-            </main>
-        </nav>
+      <nav>
+        <main>
+          <h1>Hi! I am Andrés.</h1>
+          <p>
+            Welcome to my personal website! Currently in progress, being built
+            from scratch using HTML, CSS, and JS.
+          </p>
+          <a
+            href="https://github.com/avilldev"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Check out my GitHub!
+          </a>
+        </main>
+      </nav>
     </div>
 
     <div class="theme-wrapper app-popup" id="coming-soon-popup">
-        <header class="title-bar">
-            <span class="title-text">
-                info.exe
-            </span>
-            <div class="title-buttons">
-                <button id="close-popup-btn">X</button>
-            </div>
-        </header>
+      <header class="title-bar">
+        <span class="title-text"> info.exe </span>
+        <div class="title-buttons">
+          <button id="close-popup-btn">X</button>
+        </div>
+      </header>
 
-        <nav>
-            <main>
-                <p style="text-align: center; font-weight: bold;">
-                    Currently not available. <br><br>Coming soon!
-                </p>
-            </main>
-        </nav>
+      <nav>
+        <main>
+          <p style="text-align: center; font-weight: bold">
+            Currently not available. <br /><br />Coming soon!
+          </p>
+        </main>
+      </nav>
     </div>
 
-
     <div class="theme-wrapper" id="about-me-window">
-        <header class="title-bar">
-            <span class="title-text">about.exe</span>
-            <div class="title-buttons">
-                <button id="close-about-btn">X</button>
-            </div>
-        </header>
-        <nav>
-            <main>
-                <h2>About Me</h2>
-                <div style="background-color: var(--highlight-color); color: white; padding: 10px; text-align: center;">
-                    <p>
-                        Hey, I am Andrés! I am a high school student Ottawa, Canada with a passion for any kind of building; software or hardware.
-                    </p>
-                </div>
-                
-                <p class="sm-p">
-                    <b>My coding journey</b> started when I was 6 years old, when I got my first desktop computer and learned how to code games in Scratch. These days (apart from school), I am learning how to <b>build modern websites</b>, I participate in <b>Hackclub programs</b> and organize Hackclub workshops at my school's Computer Science club.
-                </p>
-                <p class="sm-p">
-                    When I am not <i>staring</i> at a code editor, you can usually find me playing the clarinet and the piano, and composing music for my school's concert bands.
-                </p>
-                <p class="sm-p">
-                    I am currently looking into organizing <a href="https://cocoa.hackclub.com/" target="_blank" rel="noopener noreferrer">Hackclub Cocoa Ottawa</a> with my friends!
-                </p>
-            </main>
-        </nav>
+      <header class="title-bar">
+        <span class="title-text">about.exe</span>
+        <div class="title-buttons">
+          <button id="close-about-btn">X</button>
+        </div>
+      </header>
+      <nav>
+        <main>
+          <h2>About Me</h2>
+          <div
+            style="
+              background-color: var(--highlight-color);
+              color: white;
+              padding: 10px;
+              text-align: center;
+            "
+          >
+            <p>
+              Hey, I am Andrés! I am a high school student Ottawa, Canada with a
+              passion for any kind of building; software or hardware.
+            </p>
+          </div>
+
+          <p class="sm-p">
+            <b>My coding journey</b> started when I was 6 years old, when I got
+            my first desktop computer and learned how to code games in Scratch.
+            These days (apart from school), I am learning how to
+            <b>build modern websites</b>, I participate in
+            <b>Hackclub programs</b> and organize Hackclub workshops at my
+            school's Computer Science club.
+          </p>
+          <p class="sm-p">
+            When I am not <i>staring</i> at a code editor, you can usually find
+            me playing the clarinet and the piano, and composing music for my
+            school's concert bands.
+          </p>
+          <div
+            style="
+              background-color: var(--hack-club-red);
+              color: white;
+              padding: 10px;
+              text-align: center;
+            "
+          >
+            <p class="sm-p">
+              I am currently an organizer for
+              <a
+                href="https://cocoa.hackclub.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="color: white; text-decoration: underline"
+                >Hackclub Cocoa Ottawa</a
+              >
+              with really cool people!
+            </p>
+          </div>
+        </main>
+      </nav>
     </div>
 
     <div class="theme-wrapper" id="experience-window">
-        <header class="title-bar">
-            <span class="title-text">
-                experience.exe
-            </span>
-            <div class="title-buttons">
-                <button id="close-experience-btn">X</button>
-            </div>
-        </header>
-        <nav>
-            <main>
-                <h2>Experience</h2>
-                <p>
-                    <b>Title</b><br>
-                    <span><i>Position</i></span>
-                </p>
-                <p class="sm-p">
-                    Description
-                </p>
-                <hr style="border: 1px solid var(--border-dark); margin: 15px 0;">
-                <p>
-                    <b>Title</b><br>
-                    <span><i>Position</i></span>
-                </p>
-                <p class="sm-p">
-                    Description
-                </p>
-            </main>
-        </nav>
+      <header class="title-bar">
+        <span class="title-text"> experience.exe </span>
+        <div class="title-buttons">
+          <button id="close-experience-btn">X</button>
+        </div>
+      </header>
+      <nav>
+        <main>
+          <h2>Experience</h2>
+          <p>
+            <b>Title</b><br />
+            <span><i>Position</i></span>
+          </p>
+          <p class="sm-p">Description</p>
+          <hr style="border: 1px solid var(--border-dark); margin: 15px 0" />
+          <p>
+            <b>Title</b><br />
+            <span><i>Position</i></span>
+          </p>
+          <p class="sm-p">Description</p>
+        </main>
+      </nav>
     </div>
 
-
     <div class="theme-wrapper" id="projects-window">
-        <header class="title-bar">
-            <span class="title-text">
-                projects.exe
-            </span>
-            <div class="title-buttons">
-                <button id="close-projects-btn">X</button>
-            </div>
-        </header>
-        <nav>
-            <main>
-                <h2>Projects</h2>
-                <p>
-                    <b>Project Name</b><br>
-                    <span><i>Keywords</i></span>
-                </p>
-                <p class="sm-p">
-                    Description
-                </p>
-                <hr style="border: 1px solid var(--border-dark); margin: 15px 0;">
-                <p>
-                    <b>Project Name</b><br>
-                    <span><i>Keywords</i></span>
-                </p>
-                <p class="sm-p">
-                    Description
-                </p>
-            </main>
-        </nav>
+      <header class="title-bar">
+        <span class="title-text"> projects.exe </span>
+        <div class="title-buttons">
+          <button id="close-projects-btn">X</button>
+        </div>
+      </header>
+      <nav>
+        <main>
+          <h2>Projects</h2>
+          <p>
+            <b>Project Name</b><br />
+            <span><i>Keywords</i></span>
+          </p>
+          <p class="sm-p">Description</p>
+          <hr style="border: 1px solid var(--border-dark); margin: 15px 0" />
+          <p>
+            <b>Project Name</b><br />
+            <span><i>Keywords</i></span>
+          </p>
+          <p class="sm-p">Description</p>
+        </main>
+      </nav>
     </div>
 
     <div id="bsod">
-        <p>
-            A fatal exception has occured. The current portfolio will be terminated.
-        </p>
-        <p>
-            Error message: The main program cannot be terminated.
-        </p>
-        <p>* Press any key to return to Windows.</p>
-        <p>* Press CTRL+ALT+DEL again to restart your computer. You will lose any unsaved information in all applications.</p>
-        <p style="text-align: center; margin-top: 40px;">
-            Press any key to continue _
-        </p>
+      <p>
+        A fatal exception has occured. The current portfolio will be terminated.
+      </p>
+      <p>Error message: The main program cannot be terminated.</p>
+      <p>* Press any key to return to Windows.</p>
+      <p>
+        * Press CTRL+ALT+DEL again to restart your computer. You will lose any
+        unsaved information in all applications.
+      </p>
+      <p style="text-align: center; margin-top: 40px">
+        Press any key to continue _
+      </p>
     </div>
 
     <div id="start-menu">
-        <div class="start-sidebar">
-            <span><b>portfolio</b></span>
-        </div>
-        <div class="start-items">
-            <div class="start-item" id="menu-about">About Me</div>
-            <div class="start-item" id="menu-experience">Experience</div>
-            <div class="start-item" id="menu-projects">Projects</div>
-        </div>
+      <div class="start-sidebar">
+        <span><b>portfolio</b></span>
+      </div>
+      <div class="start-items">
+        <div class="start-item" id="menu-about">About Me</div>
+        <div class="start-item" id="menu-experience">Experience</div>
+        <div class="start-item" id="menu-projects">Projects</div>
+      </div>
     </div>
     <div class="taskbar">
-        <button class="start-btn">
-            Start
-        </button>
-        <div class="taskbar-tasks"></div>
-        <div class="system-tray">
-            <span id="clock">
-                12:00 AM
-            </span>
-        </div>
+      <button class="start-btn">Start</button>
+      <div class="taskbar-tasks"></div>
+      <div class="system-tray">
+        <span id="clock"> 12:00 AM </span>
+      </div>
     </div>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
