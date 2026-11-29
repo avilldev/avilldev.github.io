@@ -262,7 +262,22 @@ function openTab(key, fileName) {
     const newTab = document.createElement("span");
     newTab.className = "vscode-tab";
     newTab.dataset.project = key;
-    newTab.innerText = fileName;
+
+    const tabLabel = document.createElement("span");
+    tabLabel.innerText = fileName;
+
+    const closeBtn = document.createElement("span");
+    closeBtn.className = "close-tab-btn";
+    closeBtn.innerText = "×";
+
+    closeBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      closeTab(key, newTab);
+    });
+
+    newTab.appendChild(tabLabel);
+    newTab.appendChild(closeBtn);
+
     newTab.addEventListener("click", () => {
       openTab(key, fileName);
     });
@@ -273,6 +288,25 @@ function openTab(key, fileName) {
     tab.classList.toggle("active-tab", tab.dataset.project === key);
   });
   codeContent.innerHTML = `<p>${projectData[key]}</p>`;
+}
+
+function closeTab(key, tabElement) {
+  const index = openTabs.indexOf(key);
+  if (index > -1) {
+    openTabs.splice(index, 1);
+  }
+
+  const wasActive = tabElement.classList.contains("active-tab");
+  tabElement.remove();
+
+  if (openTabs.length === 0) {
+    codeContent.innerHTML = `<p style="color: #969696;">No files open. Click on a project file to open it.</p>`;
+  } else if (wasActive) {
+    const nextKey = openTabs[Math.min(index, openTabs.length - 1)];
+    const nextTab = tabsContainer.querySelector(`[data-project="${nextKey}"]`);
+    const nextFileName = nextTab.firstChild.innerText;
+    openTab(nextKey, nextFileName);
+  }
 }
 
 function resetVscode() {

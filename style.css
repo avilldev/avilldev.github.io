@@ -302,10 +302,6 @@ a:visited {
   max-height: 400px;
 }
 
-#vscode-window main {
-  max-height: 400px;
-}
-
 .app-popup main {
   max-height: 150px;
 }
@@ -373,6 +369,9 @@ a:visited {
 }
 
 .vscode-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   background: var(--vscode-tab-bg);
   color: #969696;
   padding: 8px 15px;
@@ -388,6 +387,17 @@ a:visited {
   padding: 8px 15px;
   border-top: 2px solid var(--vscode-blue);
   font-size: 14px;
+}
+
+.close-tab-btn {
+  font-size: 12px;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+.close-tab-btn:hover {
+  background: var(--vscode-hover-bg);
+  color: var(--title-text);
 }
 
 .vscode-code {
