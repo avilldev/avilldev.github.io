@@ -1,4 +1,5 @@
 :root {
+  /* OS colors */
   --bg-color: #008080;
   --window-bg: #c0c0c0;
   --title-bg: #000080;
@@ -6,9 +7,24 @@
   --text-color: #000000;
   --border-light: #ffffff;
   --border-dark: #808080;
+  --link-blue: #0000ff;
+  --link-visited-purple: #800080;
+
+  /* Code editor colors */
+  --bsod-blue: #0000aa;
+  --vscode-blue: #007acc;
+  --vscode-bg: #1e1e1e;
+  --vscode-sidebar-bg: #252526;
+  --vscode-tab-bg: #2d2d2d;
+  --vscode-border: #333333;
+  --vscode-hover-bg: #37373d;
+
+  /* Additional colors */
   --highlight-color: #5c6fe9;
   --hack-club-red: #ec3750;
+
   --font-main: "Courier New", Courier, monospace;
+  --font-vscode: "Cascadia Code", Consolas, "Courier New", monospace;
   --taskbar-height: 45px;
   --dafault-p-size: 20px;
 }
@@ -99,13 +115,13 @@ main p {
 }
 
 a {
-  color: #0000ff;
+  color: var(--link-blue);
   text-decoration: underline;
   cursor: url("assets/imgs/cursor.png"), pointer;
 }
 
 a:visited {
-  color: #800080;
+  color: var(--link-visited-purple);
 }
 
 .desktop-icons {
@@ -141,7 +157,7 @@ a:visited {
 }
 
 .icon:active span {
-  background-color: #000080;
+  background-color: var(--title-bg);
   color: #ffffff;
   border: 1px dotted #ffffff;
 }
@@ -153,7 +169,7 @@ a:visited {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: #0000aa;
+  background-color: var(--bsod-blue);
   color: #ffffff;
   z-index: 9999;
   padding: 10%;
@@ -286,6 +302,10 @@ a:visited {
   max-height: 400px;
 }
 
+#vscode-window main {
+  max-height: 400px;
+}
+
 .app-popup main {
   max-height: 150px;
 }
@@ -302,17 +322,18 @@ a:visited {
 .vscode-layout {
   display: flex;
   height: 500px;
-  background: #1e1e1e;
+  background: var(--vscode-bg);
   color: #d4d4d4;
   margin-top: 10px;
   border: 2px inset var(--border-dark);
+  font-family: var(--font-vscode);
 }
 
 .vscode-sidebar {
   width: max-content;
   flex-shrink: 0;
-  background: #252526;
-  border-right: 1px solid #333;
+  background: var(--vscode-sidebar-bg);
+  border-right: 1px solid var(--vscode-border);
   padding: 10px;
   font-size: 14px;
 }
@@ -330,15 +351,15 @@ a:visited {
 }
 
 .project-file:hover {
-  background: #37373d;
-  color: #ffffff;
+  background: var(--vscode-hover-bg);
+  color: var(--title-text);
 }
 
 .vscode-editor {
   flex-grow: 1;
   display: flex;
   flex-direction: column;
-  background: #1e1e1e;
+  background: var(--vscode-bg);
   border: none;
   margin: 0;
   padding: 0;
@@ -347,25 +368,25 @@ a:visited {
 
 .vscode-tabs {
   overflow-x: auto;
-  background: #2d2d2d;
+  background: var(--vscode-tab-bg);
   display: flex;
 }
 
 .vscode-tab {
-  background: #2d2d2d;
+  background: var(--vscode-tab-bg);
   color: #969696;
   padding: 8px 15px;
   font-size: 14px;
-  border-right: 1px solid #1e1e1e;
+  border-right: 1px solid var(--vscode-bg);
   white-space: nowrap;
   cursor: url("assets/imgs/cursor.png"), pointer;
 }
 
 .active-tab {
-  background: #1e1e1e;
-  color: #ffffff;
+  background: var(--vscode-bg);
+  color: var(--title-text);
   padding: 8px 15px;
-  border-top: 2px solid #007acc;
+  border-top: 2px solid var(--vscode-blue);
   font-size: 14px;
 }
 
