@@ -278,22 +278,11 @@ a:visited {
   z-index: 1000;
 }
 
-#projects-window {
-  display: none;
-  top: 30%;
-  left: 35%;
-  z-index: 1000;
-}
-
 #about-me-window main {
   max-height: 500px;
 }
 
 #experience-window main {
-  max-height: 400px;
-}
-
-#projects-window main {
   max-height: 400px;
 }
 
@@ -320,7 +309,8 @@ a:visited {
 }
 
 .vscode-sidebar {
-  width: 160px;
+  width: max-content;
+  flex-shrink: 0;
   background: #252526;
   border-right: 1px solid #333;
   padding: 10px;
@@ -334,8 +324,14 @@ a:visited {
 }
 
 .vscode-sidebar li {
+  white-space: nowrap;
   margin-bottom: 8px;
   cursor: url("assets/imgs/cursor.png"), pointer;
+}
+
+.project-file:hover {
+  background: #37373d;
+  color: #ffffff;
 }
 
 .vscode-editor {
@@ -350,12 +346,24 @@ a:visited {
 }
 
 .vscode-tabs {
+  overflow-x: auto;
   background: #2d2d2d;
   display: flex;
 }
 
+.vscode-tab {
+  background: #2d2d2d;
+  color: #969696;
+  padding: 8px 15px;
+  font-size: 14px;
+  border-right: 1px solid #1e1e1e;
+  white-space: nowrap;
+  cursor: url("assets/imgs/cursor.png"), pointer;
+}
+
 .active-tab {
   background: #1e1e1e;
+  color: #ffffff;
   padding: 8px 15px;
   border-top: 2px solid #007acc;
   font-size: 14px;
@@ -371,7 +379,6 @@ a:visited {
   .app-popup,
   #about-me-window,
   #experience-window,
-  #projects-window,
   #vscode-window {
     left: 5%;
     top: 10%;

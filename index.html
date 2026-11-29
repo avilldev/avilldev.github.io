@@ -148,31 +148,6 @@
       </nav>
     </div>
 
-    <div class="theme-wrapper" id="projects-window">
-      <header class="title-bar">
-        <span class="title-text"> projects.exe </span>
-        <div class="title-buttons">
-          <button id="close-projects-btn">X</button>
-        </div>
-      </header>
-      <nav>
-        <main>
-          <h2>Projects</h2>
-          <p>
-            <b>Project Name</b><br />
-            <span><i>Keywords</i></span>
-          </p>
-          <p class="sm-p">Description</p>
-          <hr style="border: 1px solid var(--border-dark); margin: 15px 0" />
-          <p>
-            <b>Project Name</b><br />
-            <span><i>Keywords</i></span>
-          </p>
-          <p class="sm-p">Description</p>
-        </main>
-      </nav>
-    </div>
-
     <div class="theme-wrapper" id="vscode-window">
       <header class="title-bar">
         <span class="title-text"> vscode.exe </span>
@@ -184,18 +159,19 @@
         <aside class="vscode-sidebar">
           <p>EXPLORER</p>
           <ul>
-            <li>PORTFOLIO</li>
-            <li>index.html</li>
-            <li>style.css</li>
-            <li>script.js</li>
+            <li>PROJECTS</li>
+            <li class="project-file" data-project="welcome">welcome.md</li>
+            <li class="project-file" data-project="astrobie">astrobie.pcb</li>
+            <li class="project-file" data-project="the-gate">the-gate.html</li>
+            <li class="project-file" data-project="personal-website">
+              personal-website.html
+            </li>
           </ul>
         </aside>
         <main class="vscode-editor">
-          <div class="vscode-tabs">
-            <span class="active-tab"> index.html </span>
-          </div>
-          <div class="vscode-code">
-            <p>print("Hello, World!")</p>
+          <div class="vscode-tabs" id="vscode-tabs"></div>
+          <div class="vscode-code" id="vscode-content">
+            <p>Checkout my projects!</p>
           </div>
         </main>
       </div>

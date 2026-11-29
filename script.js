@@ -211,21 +211,15 @@ closeExperienceBtn.addEventListener("click", () => {
 });
 
 const menuProjects = document.getElementById("menu-projects");
-const projectsWindow = document.getElementById("projects-window");
-const closeProjectsBtn = document.getElementById("close-projects-btn");
 
 menuProjects.addEventListener("click", () => {
-  projectsWindow.style.display = "block";
+  vscodeWindow.style.display = "block";
   startMenu.style.display = "none";
 
   document
     .querySelectorAll(".theme-wrapper")
     .forEach((w) => (w.style.zIndex = 100));
-  projectsWindow.style.zIndex = 2000;
-});
-
-closeProjectsBtn.addEventListener("click", () => {
-  projectsWindow.style.display = "none";
+  vscodeWindow.style.zIndex = 2000;
 });
 
 const vscodeIcon = document.getElementById("icon-vscode");
@@ -243,4 +237,55 @@ vscodeIcon.addEventListener("click", () => {
 
 closeVscodeBtn.addEventListener("click", () => {
   vscodeWindow.style.display = "none";
+  resetVscode();
 });
+
+const projectData = {
+  welcome:
+    "Welcome to my personal website! This is a web development project that I created using HTML, CSS, and JavaScript. It is a simple website that showcases my skills and projects. The source code is available for download.",
+  astrobie:
+    "Astrobie is a PCB design project that I created using KiCad. It is a small, compact board that can be used for various applications. The design files are available for download.",
+  "the-gate":
+    "The Gate is a web development project that I created using HTML, CSS, and JavaScript. It is a simple website that showcases my skills and projects. The source code is available for download.",
+  "personal-website":
+    "This personal website is a web development project that I created using HTML, CSS, and JavaScript. It is a simple website that showcases my skills and projects. The source code is available for download.",
+};
+
+const projectFiles = document.querySelectorAll(".project-file");
+const tabsContainer = document.getElementById("vscode-tabs");
+let openTabs = [];
+const codeContent = document.getElementById("vscode-content");
+
+function openTab(key, fileName) {
+  if (!openTabs.includes(key)) {
+    openTabs.push(key);
+    const newTab = document.createElement("span");
+    newTab.className = "vscode-tab";
+    newTab.dataset.project = key;
+    newTab.innerText = fileName;
+    newTab.addEventListener("click", () => {
+      openTab(key, fileName);
+    });
+    tabsContainer.appendChild(newTab);
+  }
+
+  tabsContainer.querySelectorAll(".vscode-tab").forEach((tab) => {
+    tab.classList.toggle("active-tab", tab.dataset.project === key);
+  });
+  codeContent.innerHTML = `<p>${projectData[key]}</p>`;
+}
+
+function resetVscode() {
+  openTabs = [];
+  tabsContainer.innerHTML = "";
+  openTab("welcome", "welcome.md");
+}
+
+projectFiles.forEach((file) => {
+  file.addEventListener("click", () => {
+    const key = file.getAttribute("data-project");
+    openTab(key, file.innerText.trim());
+  });
+});
+
+resetVscode();
